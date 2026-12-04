@@ -16,3 +16,19 @@
 Для локального просмотра: `python3 -m http.server 8000` из этой папки.
 
 Исходная папка toshapetrov.github.io-main не изменена.
+
+
+### Адаптивные копии изображений
+
+После обновления HTML или языковых версий выполните `python3 scripts/responsive_media.py`.
+Скрипт использует локальные `cwebp` и `ffprobe` на этапе сборки. Готовые WebP
+сохраняются в `images/responsive/` и доставляются GitHub Pages как обычные файлы.
+Ссылки на полноразмерные изображения продолжают открывать исходники.
+
+
+### ScannerGlitch
+
+Исходник приложения — `ru/pet/scannerglitch.jsx`. После правок JSX пересоберите
+готовый скрипт командой
+`esbuild ru/pet/scannerglitch.jsx --minify --target=es2017 --outfile=ru/pet/scannerglitch.js`.
+На .ru эти файлы лежат в `pet/`. Опубликованная страница использует готовый JS.
