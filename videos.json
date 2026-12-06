@@ -1223,45 +1223,48 @@
     "watchPage": "zh/videos/vse-patsany-popadayut-v-ray.html"
   },
   {
-    "enabled": false,
-    "draft": true,
+    "enabled": true,
+    "draft": false,
     "page": "exhibitions/defile-v-kostyumah-lva-baksta-2026.html",
     "src": "../images/bakst-2026/bakst-portfolio-web.mp4",
     "poster": "../images/bakst-2026/bakst-portfolio-poster.webp",
     "name": "A Fashion Show in Léon Bakst’s Costumes — installation documentation",
     "description": "Video documentation of the installation at the Léon Bakst exhibition at the Tretyakov Gallery.",
-    "uploadDate": "",
+    "uploadDate": "2026-12-06",
     "duration": "PT1M44.7S",
     "inLanguage": "en",
     "schemaId": "video-portfolio",
-    "backgroundHint": false
+    "backgroundHint": false,
+    "sitemapDuration": 105
   },
   {
-    "enabled": false,
-    "draft": true,
+    "enabled": true,
+    "draft": false,
     "page": "ru/exhibitions/defile-v-kostyumah-lva-baksta-2026.html",
     "src": "../../images/bakst-2026/bakst-portfolio-web.mp4",
     "poster": "../../images/bakst-2026/bakst-portfolio-poster.webp",
     "name": "Дефиле в костюмах Льва Бакста — видеодокументация инсталляции",
     "description": "Видеодокументация инсталляции «Дефиле» на выставке «Лев Бакст» в Третьяковской галерее.",
-    "uploadDate": "",
+    "uploadDate": "2026-12-06",
     "duration": "PT1M44.7S",
     "inLanguage": "ru",
     "schemaId": "video-portfolio",
-    "backgroundHint": false
+    "backgroundHint": false,
+    "sitemapDuration": 105
   },
   {
-    "enabled": false,
-    "draft": true,
+    "enabled": true,
+    "draft": false,
     "page": "zh/exhibitions/defile-v-kostyumah-lva-baksta-2026.html",
     "src": "../../images/bakst-2026/bakst-portfolio-web.mp4",
     "poster": "../../images/bakst-2026/bakst-portfolio-poster.webp",
     "name": "列昂·巴克斯特服装影像秀——装置影像记录",
     "description": "特列季亚科夫画廊列昂·巴克斯特展览中的装置影像记录。",
-    "uploadDate": "",
+    "uploadDate": "2026-12-06",
     "duration": "PT1M44.7S",
     "inLanguage": "zh-Hans",
     "schemaId": "video-portfolio",
-    "backgroundHint": false
+    "backgroundHint": false,
+    "sitemapDuration": 105
   }
 ]
