@@ -43,7 +43,7 @@
     }
     window.ym(counter, 'init', {
       ssr: true, ecommerce: 'dataLayer', referrer: document.referrer, url: location.href,
-      clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: true,
+      clickmap: !location.pathname.startsWith('/room/'), trackLinks: true, accurateTrackBounce: true, webvisor: !location.pathname.startsWith('/room/'),
     });
     const url = 'https://mc.yandex.ru/metrika/tag.js';
     if (document.querySelector(`script[src="${url}"]`)) return;
