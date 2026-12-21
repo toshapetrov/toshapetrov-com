@@ -42,7 +42,7 @@
       window.ym.l = Date.now();
     }
     window.ym(counter, 'init', {
-      ssr: true, ecommerce: 'dataLayer', referrer: document.referrer, url: location.href,
+      ssr: false, ecommerce: 'dataLayer', referrer: document.referrer, url: location.href,
       clickmap: !location.pathname.startsWith('/room/') && !location.pathname.endsWith('/notes.html'), trackLinks: true, accurateTrackBounce: true, webvisor: !location.pathname.startsWith('/room/') && !location.pathname.endsWith('/notes.html'),
     });
     const url = 'https://mc.yandex.ru/metrika/tag.js';
