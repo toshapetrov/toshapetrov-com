@@ -32,6 +32,26 @@
     @media (max-width: 560px) {
       .bakst-project .bakst-workspace { grid-template-columns: minmax(0, 1fr); }
     }
+    .bakst-related { margin-block: 2rem; }
+    .bakst-related div { display:grid; grid-template-columns: minmax(110px,.56fr) minmax(112px,.666fr) 1.68fr; gap:1.25rem 1rem; align-items:end; }
+    .bakst-related a { margin:0; font-size:.9em; }
+    .bakst-related a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+    .bakst-related img { width:100%; margin-bottom:.5rem; }
+    .bakst-related span { display:block; }
+    @media (max-width:560px) {
+      .bakst-related div { grid-template-columns:1fr; }
+      .bakst-related a { width:fit-content; max-width:100%; }
+      .bakst-related a:first-child { width:min(47.45vw,201px); }
+      .bakst-related a:nth-child(2) { width:min(56.58vw,240px); }
+      .bakst-related a:last-child { width:100%; }
+      .bakst-related span { display:inline; }
+      .bakst-related span::before { content:'· '; }
+    }
+    @media (min-width:561px) {
+      .bakst-related div { row-gap:0; }
+      .bakst-related a { display:grid; grid-row:span 3; grid-template-rows:subgrid; align-self:stretch; }
+      .bakst-related img { align-self:end; }
+    }
   </style>
   <meta name="author" content="Tosha Petrov">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -153,6 +173,23 @@
     <figcaption>The orange costume on the installation screens at the Tretyakov Gallery.</figcaption>
   </figure>
   <p>Thank you to the Tretyakov Gallery, the curators and <a data-link-category="collaborator" href="https://t.me/art_times_ru">Natalia Goryunova</a> for their trust!</p>
+  <section class="bakst-related" aria-labelledby="related-works">
+    <h2 id="related-works">Other works</h2>
+    <div>
+      <a href="../performans-muhi-2026.html" data-source="defile-v-kostyumah-lva-baksta-2026" data-destination="performans-muhi-2026" data-position="1">
+        <img src="../previews/n1-400.webp" srcset="../previews/n1-200.webp 200w, ../previews/n1-400.webp 400w, ../previews/n1-612.webp 612w" sizes="(max-width:423px) 47.45vw, (max-width:560px) 201px, 110px" width="768" height="1376" loading="lazy" decoding="async" alt="">
+        The Fly’s Performance <span>2026</span>
+      </a>
+      <a href="obrazy-pamyati-2025.html" data-source="defile-v-kostyumah-lva-baksta-2026" data-destination="obrazy-pamyati-2025" data-position="2">
+        <img src="../previews/photo-03-400.webp" srcset="../previews/photo-03-200.webp 200w, ../previews/photo-03-400.webp 400w, ../previews/photo-03-612.webp 612w" sizes="(max-width:423px) 56.58vw, (max-width:560px) 240px, 124px" width="852" height="1280" loading="lazy" decoding="async" alt="">
+        Images of Memory <span>2025</span>
+      </a>
+      <a href="narspi-2024.html" data-source="defile-v-kostyumah-lva-baksta-2026" data-destination="narspi-2024" data-position="3">
+        <img src="../previews/photo-02-400.webp" srcset="../previews/photo-02-200.webp 200w, ../previews/photo-02-400.webp 400w, ../previews/photo-02-612.webp 612w" sizes="(max-width:360px) calc(100vw - 64px), (max-width:560px) calc(100vw - 72px), 306px" width="612" height="364" loading="lazy" decoding="async" alt="">
+        Narspi <span>2024</span>
+      </a>
+    </div>
+  </section>
   <section aria-labelledby="project-press"><h2 id="project-press">Press about the project</h2><p>Pitch · Dvustoronniy Skotch (Telegram) · <time datetime="2026-12-16">16 December 2026</time></p><p><a data-link-category="media" data-project-source="" href="https://t.me/pitchmuseums/320" target="_blank" rel="noopener noreferrer">Seven Noteworthy Museum References of 2026</a></p><p>Défilé is featured as the fourth project in a roundup of museum projects of the year.</p><p>Journalist Online (MSU Faculty of Journalism) · <time datetime="2026-12-14">14 December 2026</time> · Lada Zamotokhina</p><p><a data-link-category="media" href="https://journonline.msu.ru/articles/note/epokha-odetaya-v-modern/" target="_blank" rel="noopener noreferrer">An Era Dressed in Art Nouveau</a></p><p>In her exhibition review, Lada Zamotokhina highlights the video project Défilé and names its creator, Tosha Petrov.</p><p>Art MUSE · <time datetime="2026-11-24">24 November 2026</time> · Irina Pivkina</p><p><a data-link-category="media" href="https://www.artmusemagazine.ru/events/lev-bakst-tretyakovka" target="_blank" rel="noopener noreferrer">Léon Bakst Takes to the Catwalk</a></p><p>Irina Pivkina’s article about Défilé explores the costumes, movement and visual direction. Natalia Goryunova of the Tretyakov Gallery discusses how the project was developed.</p></section>
 </article>
   <nav aria-label="Navigation"><a href="../exhibitions.html">← All Exhibitions</a></nav>
